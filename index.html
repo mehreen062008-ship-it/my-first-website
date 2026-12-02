@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Maryam Talib | Radiologist</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI',sans-serif; }
+body { background:#061a2e; color:#eaf2f8; overflow-x:hidden; }
+header { background:#041222; color:white; padding:18px 20px; display:flex; justify-content:space-between; align-items:center; position:sticky; top:0; z-index:100; border-bottom:1px solid #1a3a5a; }
+header h1 { font-size:20px; color:#4fc3f7; }
+header h1 span { color:white; font-size:13px; display:block; font-weight:400; }
+header a { color:white; text-decoration:none; background:linear-gradient(45deg,#0077ff,#00c6ff); padding:10px 18px; border-radius:20px; font-weight:bold; font-size:14px; box-shadow:0 4px 15px rgba(0,119,255,0.4); }
+
+@keyframes fadeUp { from { opacity:0; transform:translateY(30px); } to { opacity:1; transform:translateY(0); } }
+@keyframes float { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-12px); } }
+@keyframes glow { 0%,100% { box-shadow:0 0 20px rgba(0,198,255,0.4); } 50% { box-shadow:0 0 35px rgba(0,198,255,0.8); } }
+@keyframes zoomIn { from { transform:scale(0.9); opacity:0; } to { transform:scale(1); opacity:1; } }
+
+.hero { background: radial-gradient(circle at top, #0a2f52 0%, #061a2e 70%); color:white; text-align:center; padding:45px 20px 55px; }
+.hero img { width:270px; height:270px; object-fit:cover; border-radius:50%; border:4px solid #00c6ff; margin-bottom:20px; animation: zoomIn 1s ease, float 3s ease-in-out infinite, glow 3s ease-in-out infinite; }
+.hero h2 { font-size:30px; line-height:1.3; animation: fadeUp 1s ease; }
+.hero h2 span { color:#00c6ff; }
+.hero p { color:#b8d4e8; font-size:16px; margin:12px 0 22px; }
+.hero button { background:linear-gradient(45deg,#0077ff,#00c6ff); color:white; border:none; padding:14px 28px; border-radius:25px; font-size:16px; font-weight:bold; box-shadow:0 5px 20px rgba(0,119,255,0.5); }
+
+.section { padding:32px 18px; max-width:950px; margin:auto; }
+.section h3 { color:#00c6ff; font-size:26px; margin-bottom:18px; text-align:center; }
+.section h3 span { color:white; }
+.about { background:#0b2947; border:1px solid #1a4a75; border-radius:20px; padding:22px; text-align:center; animation: fadeUp 1s ease; }
+.about img { width:100%; max-height:260px; object-fit:cover; border-radius:14px; margin:15px 0; border:1px solid #1a4a75; }
+.about p { color:#d3e6f2; line-height:1.6; }
+
+.services { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.card { background:#0b2947; border:1px solid #1a4a75; border-radius:18px; overflow:hidden; transition:0.3s; animation: fadeUp 0.8s ease; }
+.card:hover { transform:translateY(-8px); border-color:#00c6ff; box-shadow:0 10px 30px rgba(0,198,255,0.25); }
+.card img { width:100%; height:155px; object-fit:cover; }
+.card div { padding:16px; text-align:center; }
+.card h4 { color:#00c6ff; margin-bottom:6px; font-size:17px; }
+.card p { color:#c2d9ea; font-size:14px; line-height:1.5; }
+
+.why { background:linear-gradient(135deg,#0b2947,#0a3a62); border:1px solid #1a4a75; border-radius:20px; padding:22px; text-align:center; }
+.why img { width:100%; height:200px; object-fit:cover; border-radius:14px; margin-bottom:15px; }
+.why li { list-style:none; margin:10px 0; font-size:16px; color:#eaf2f8; }
+
+.gallery { display:grid; grid-template-columns:1fr 1fr 1fr; gap:10px; }
+.gallery img { width:100%; height:125px; object-fit:cover; border-radius:12px; border:1px solid #1a4a75; transition:0.3s; }
+.gallery img:hover { transform:scale(1.07); border-color:#00c6ff; }
+
+.contact { background:linear-gradient(135deg,#041222,#0a3a62); border:1px solid #1a4a75; text-align:center; padding:30px 20px; border-radius:20px; }
+.contact img { width:100%; height:180px; object-fit:cover; border-radius:12px; margin:15px 0; }
+.contact a { display:inline-block; margin-top:12px; background:#25D366; color:white; padding:13px 28px; border-radius:25px; text-decoration:none; font-weight:bold; box-shadow:0 5px 20px rgba(37,211,102,0.4); }
+.contact p { color:#c2d9ea; }
+footer { text-align:center; padding:18px; font-size:13px; color:#7a9bb5; }
+@media(max-width:600px){ .services{grid-template-columns:1fr;} .gallery{grid-template-columns:1fr 1fr;} .hero img{width:220px;height:220px;} .hero h2{font-size:26px;} }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Dr. Maryam Talib<span>MBBS, FCPS Radiology</span></h1>
+  <a href="#contact">Book Now</a>
+</header>
+
+<div class="hero">
+  <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=600&q=80" alt="Female Doctor">
+  <h2>Expert Radiology,<br><span>With Care & Precision</span></h2>
+  <p>10+ Years Experience | Multan, Pakistan</p>
+  <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">✨ Book Your Scan Now</button>
+</div>
+
+<div class="section">
+  <div class="about">
+    <h3>About <span>Dr. Maryam Talib</span></h3>
+    <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80" alt="Hospital">
+    <p>Dr. Maryam Talib is a highly qualified and compassionate Radiologist. She believes every scan tells a story, and every patient deserves clear answers.</p>
+    <br>
+    <p><b style="color:#00c6ff;">Qualification:</b> MBBS, FCPS Radiology<br><b style="color:#00c6ff;">Experience:</b> 10+ Years<br><b style="color:#00c6ff;">Location:</b> Multan, Pakistan</p>
+  </div>
+</div>
+
+<div class="section">
+  <h3>✨ Our <span>Services</span></h3>
+  <div class="services">
+    <div class="card"><img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?w=600&q=80"><div><h4>🩻 X-Ray</h4><p>Fast digital X-Ray for bones & chest.</p></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?w=600&q=80"><div><h4>🤰 Ultrasound</h4><p>Pregnancy & abdomen ultrasound.</p></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?w=600&q=80"><div><h4>🧠 CT Scan</h4><p>Advanced CT for brain & body.</p></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1559757175-5700dde675bc?w=600&q=80"><div><h4>🦴 MRI</h4><p>Clear & precise MRI diagnosis.</p></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=600&q=80"><div><h4>🎗️ Mammography</h4><p>Safe breast cancer screening.</p></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&q=80"><div><h4>👶 Doppler</h4><p>Color Doppler for baby & blood flow.</p></div></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="why">
+    <h3>Why Choose Us?</h3>
+    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&q=80" alt="Clinic">
+    <li>✅ Same Day Report</li>
+    <li>✅ Latest Machines & Safe Technology</li>
+    <li>✅ Female Friendly Environment</li>
+    <li>✅ Affordable Prices</li>
+  </div>
+</div>
+
+<div class="section">
+  <h3>📸 Our Clinic <span>Gallery</span></h3>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=400&q=80">
+    <img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?w=400&q=80">
+    <img src="https://images.unsplash.com/photo-1559757175-5700dde675bc?w=400&q=80">
+  </div>
+</div>
+
+<div class="section" id="contact">
+  <div class="contact">
+    <h3 style="color:white;">Book Your Appointment</h3>
+    <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&q=80" alt="Appointment">
+    <p>Timings: Mon - Sat | 9 AM - 8 PM<br>Clinic: Multan, Pakistan</p>
+    <a href="https://wa.me/923001234567">💬 Book on WhatsApp</a>
+    <br><br><p>Phone: 0300-1234567</p>
+  </div>
+</div>
+
+<footer>© 2026 Dr. Maryam Talib - All Rights Reserved</footer>
+
+</body>
+</html>
